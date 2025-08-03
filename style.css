@@ -1,0 +1,243 @@
+/* Reset */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+body {
+  font-family: 'Nunito', sans-serif;
+  background: #fff7e6;
+  color: #3e2c20;
+  line-height: 1.6;
+}
+
+/* Hero */
+.hero {
+  background: linear-gradient(135deg, #ff6f61, #ffa07a);
+  height: 50vh;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  color: white;
+  text-align: center;
+  position: relative;
+  box-shadow: 0 4px 15px rgba(255,111,97,0.5);
+}
+.hero-overlay {
+  max-width: 600px;
+  padding: 0 20px;
+}
+.hero h1 {
+  font-size: 3rem;
+  font-weight: 700;
+  margin-bottom: 0.3rem;
+}
+.hero p {
+  font-size: 1.4rem;
+  margin-bottom: 1.2rem;
+}
+.cta {
+  background: #fff3e0;
+  color: #ff6f61;
+  padding: 12px 36px;
+  border-radius: 40px;
+  font-weight: 700;
+  text-decoration: none;
+  box-shadow: 0 3px 10px rgba(255,111,97,0.4);
+  transition: background 0.3s ease, color 0.3s ease;
+}
+.cta:hover {
+  background: #ff6f61;
+  color: white;
+  box-shadow: 0 6px 18px rgba(255,111,97,0.7);
+  transform: scale(1.05);
+}
+
+/* Menu */
+.menu {
+  padding: 40px 20px;
+  text-align: center;
+}
+.menu h2 {
+  font-size: 2.4rem;
+  margin-bottom: 40px;
+  color: #cc5533;
+  text-shadow: 1px 1px 3px #f7c59f;
+}
+.menu-cards {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: 24px;
+}
+.card {
+  background: #ffdfb8;
+  width: 220px;
+  padding: 25px 20px;
+  border-radius: 18px;
+  box-shadow: 0 6px 15px rgba(204,85,51,0.3);
+  cursor: default;
+  transition: transform 0.3s ease, box-shadow 0.3s ease;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  color: #6a3f26;
+}
+.card:hover {
+  transform: translateY(-10px);
+  box-shadow: 0 12px 30px rgba(204,85,51,0.5);
+}
+.card i {
+  font-size: 48px;
+  margin-bottom: 15px;
+  color: #cc5533;
+}
+.card h3 {
+  font-size: 1.5rem;
+  margin-bottom: 10px;
+}
+.price {
+  background: #cc5533;
+  color: #fff3e0;
+  font-weight: 700;
+  padding: 8px 24px;
+  border-radius: 40px;
+  font-size: 1.1rem;
+  box-shadow: 0 3px 10px rgba(204,85,51,0.4);
+}
+.price.premium {
+  background: #d84315;
+  box-shadow: 0 4px 12px rgba(216,67,21,0.6);
+}
+
+/* Visit Us */
+.visit-us {
+  background: #fff3e0;
+  padding: 40px 20px;
+  max-width: 700px;
+  margin: 60px auto 40px;
+  border-radius: 18px;
+  box-shadow: 0 8px 24px rgba(255,111,97,0.2);
+  text-align: center;
+}
+.visit-us h2 {
+  font-size: 2.2rem;
+  margin-bottom: 30px;
+  color: #cc5533;
+}
+.info-box {
+  display: flex;
+  align-items: center;
+  margin-bottom: 20px;
+  color: #6a3f26;
+  font-size: 1.15rem;
+  justify-content: center;
+}
+.info-box i {
+  font-size: 28px;
+  margin-right: 12px;
+  color: #ff6f61;
+}
+.info-box a {
+  color: #cc5533;
+  text-decoration: none;
+  font-weight: 600;
+}
+.info-box a:hover {
+  text-decoration: underline;
+}
+
+/* Timings */
+.timings {
+  max-width: 400px;
+  margin: 0 auto 60px;
+  padding: 0 20px;
+  text-align: center;
+}
+.timings h2 {
+  font-size: 2rem;
+  margin-bottom: 30px;
+  color: #cc5533;
+}
+.timings ul {
+  list-style: none;
+  padding-left: 0;
+}
+.timings li {
+  background: #ffdbb5;
+  margin-bottom: 15px;
+  border-radius: 40px;
+  padding: 14px 22px;
+  display: flex;
+  justify-content: space-between;
+  font-weight: 600;
+  box-shadow: 0 3px 10px rgba(204,85,51,0.2);
+  color: #6a3f26;
+  transition: background 0.3s ease;
+}
+.timings li:hover {
+  background: #ffb886;
+  color: #fff3e0;
+  box-shadow: 0 6px 18px rgba(204,85,51,0.4);
+}
+.day {
+  padding: 6px 16px;
+  border-radius: 30px;
+  background: #cc5533;
+  color: #fff3e0;
+  min-width: 100px;
+  text-align: center;
+}
+.monday {
+  background: #d84315;
+}
+
+/* Footer */
+footer {
+  text-align: center;
+  background: #cc5533;
+  color: white;
+  padding: 18px 20px;
+  font-weight: 600;
+  letter-spacing: 0.04em;
+}
+
+/* WhatsApp Button */
+.whatsapp-btn {
+  position: fixed;
+  bottom: 24px;
+  right: 24px;
+  background-color: #25d366;
+  color: white;
+  width: 56px;
+  height: 56px;
+  border-radius: 50%;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  font-size: 28px;
+  box-shadow: 0 4px 12px rgba(37, 211, 102, 0.5);
+  z-index: 1000;
+  transition: background-color 0.3s ease;
+  text-decoration: none;
+}
+.whatsapp-btn:hover {
+  background-color: #1ebe57;
+}
+
+/* Responsive */
+@media (max-width: 700px) {
+  .menu-cards {
+    flex-direction: column;
+    align-items: center;
+  }
+  .card {
+    width: 90%;
+  }
+  .timings {
+    max-width: 90%;
+  }
+  .visit-us {
+    max-width: 90%;
+  }
+}
